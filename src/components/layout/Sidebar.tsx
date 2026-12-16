@@ -1,9 +1,10 @@
 import { NavLink } from 'react-router';
-import { ChartIcon, CloseIcon, OrdersIcon, SettingsIcon, UsersIcon } from '../ui/icons';
+import { ChartIcon, CloseIcon, OrdersIcon, ProductsIcon, SettingsIcon, UsersIcon } from '../ui/icons';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Overview', icon: ChartIcon, end: true },
   { to: '/orders', label: 'Orders', icon: OrdersIcon, end: false },
+  { to: '/products', label: 'Products', icon: ProductsIcon, end: false },
   { to: '/customers', label: 'Customers', icon: UsersIcon, end: false },
   { to: '/settings', label: 'Settings', icon: SettingsIcon, end: false },
 ];

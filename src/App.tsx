@@ -7,6 +7,7 @@ import { ThemeProvider } from './context/ThemeProvider';
 // downloaded when the Overview page is opened.
 const OverviewPage = lazy(() => import('./pages/OverviewPage').then((m) => ({ default: m.OverviewPage })));
 const OrdersPage = lazy(() => import('./pages/OrdersPage').then((m) => ({ default: m.OrdersPage })));
+const ProductsPage = lazy(() => import('./pages/ProductsPage').then((m) => ({ default: m.ProductsPage })));
 const CustomersPage = lazy(() => import('./pages/CustomersPage').then((m) => ({ default: m.CustomersPage })));
 const CustomerDetailPage = lazy(() =>
   import('./pages/CustomerDetailPage').then((m) => ({ default: m.CustomerDetailPage })),
@@ -26,6 +27,7 @@ export function App() {
           <Route element={<Layout />}>
             <Route index element={<OverviewPage />} />
             <Route path="orders" element={<OrdersPage />} />
+            <Route path="products" element={<ProductsPage />} />
             <Route path="customers" element={<CustomersPage />} />
             <Route path="customers/:customerId" element={<CustomerDetailPage />} />
             <Route path="settings" element={<SettingsPage />} />
