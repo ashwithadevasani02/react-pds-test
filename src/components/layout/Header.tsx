@@ -1,6 +1,5 @@
 import { useTheme } from '../../context/theme';
 import { MenuIcon, MoonIcon, SunIcon } from '../ui/icons';
-import { SyncButton } from './SyncButton';
 
 interface HeaderProps {
   sidebarId: string;
@@ -26,7 +25,6 @@ export function Header({ sidebarId, isSidebarOpen, onMenuClick }: HeaderProps) {
       </button>
 
       <div className="ml-auto flex items-center gap-2">
-        <SyncButton />
         <button
           type="button"
           onClick={toggleTheme}

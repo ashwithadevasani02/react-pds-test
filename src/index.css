@@ -1,5 +1,23 @@
 @import 'tailwindcss';
 
+/*
+ * Theme: the accent colour. Every `blue-*` class in the app (logo, active nav item, buttons,
+ * links, focus rings) now resolves to this emerald palette.
+ */
+@theme {
+  --color-blue-50: #ecfdf5;
+  --color-blue-100: #d1fae5;
+  --color-blue-200: #a7f3d0;
+  --color-blue-300: #6ee7b7;
+  --color-blue-400: #34d399;
+  --color-blue-500: #10b981;
+  --color-blue-600: #059669;
+  --color-blue-700: #047857;
+  --color-blue-800: #065f46;
+  --color-blue-900: #064e3b;
+  --color-blue-950: #022c22;
+}
+
 /* Dark mode is driven by a `.dark` class on <html> (see ThemeProvider). */
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -9,7 +27,7 @@
  * always assigned in the same order so a series keeps its colour everywhere.
  */
 :root {
-  --series-1: #257de0;
+  --series-1: #059669;
   --series-2: #f47230;
   --series-3: #00b894;
   --series-4: #f2a600;
@@ -22,7 +40,7 @@
 }
 
 .dark {
-  --series-1: #338ced;
+  --series-1: #10b981;
   --series-2: #e76624;
   --series-3: #00a888;
   --series-4: #d28e05;
@@ -35,7 +53,7 @@
 }
 
 body {
-  @apply bg-gray-50 text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100;
+  @apply bg-emerald-50 text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100;
 }
 
 /* Recharts draws a focus outline around the whole SVG on click; keep it for keyboard users only. */
