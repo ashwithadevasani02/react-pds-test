@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 // `base` matches the GitHub Pages project URL:
 // https://ozgurvatandas.github.io/admin-dashboard-react/
 export default defineConfig({
-  base: '/admin-dashboard-react/',
+  base: '/',
   plugins: [react(), tailwindcss()],
   test: {
     environment: 'jsdom',
