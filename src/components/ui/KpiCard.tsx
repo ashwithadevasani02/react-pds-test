@@ -16,9 +16,9 @@ export function KpiCard({ label, value, change }: KpiCardProps) {
   }[trend];
 
   return (
-    <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-800 dark:bg-gray-900">
-      <p className="text-sm font-medium text-gray-500 dark:text-gray-400">{label}</p>
-      <p className="mt-2 text-2xl font-semibold tracking-tight tabular-nums">{value}</p>
+    <div className="rounded-xl border border-t-4 border-gray-200 border-t-purple-500 bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-gray-800 dark:border-t-purple-400 dark:bg-gray-900">
+      <p className="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{label}</p>
+      <p className="mt-2 text-3xl font-semibold tracking-tight tabular-nums">{value}</p>
       <p className="mt-2 flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
         <span className={`rounded-md px-1.5 py-0.5 font-medium ${trendClass}`}>
           {trend === 'up' && <span aria-hidden="true">▲ </span>}
