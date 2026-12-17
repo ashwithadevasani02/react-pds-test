@@ -31,7 +31,7 @@ export function Sidebar({ id, isOpen, onClose }: SidebarProps) {
       >
         <div className="flex h-16 items-center justify-between px-5">
           <span className="flex items-center gap-2 font-semibold">
-            <span aria-hidden="true" className="grid size-8 place-items-center rounded-lg bg-blue-600 text-white">
+            <span aria-hidden="true" className="grid size-8 place-items-center rounded-lg bg-purple-600 text-white">
               <ChartIcon className="size-5" />
             </span>
             Northwind Admin
@@ -55,9 +55,9 @@ export function Sidebar({ id, isOpen, onClose }: SidebarProps) {
                   end={end}
                   onClick={onClose}
                   className={({ isActive }) =>
-                    `flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-blue-600 ${
+                    `flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-purple-600 ${
                       isActive
-                        ? 'bg-blue-50 text-blue-700 dark:bg-blue-500/15 dark:text-blue-300'
+                        ? 'bg-purple-50 text-purple-700 dark:bg-purple-500/15 dark:text-purple-300'
                         : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100'
                     }`
                   }

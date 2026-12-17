@@ -24,11 +24,13 @@ export function Header({ sidebarId, isSidebarOpen, onMenuClick }: HeaderProps) {
         <MenuIcon className="size-5" />
       </button>
 
+      <p className="hidden text-sm font-medium text-gray-700 sm:block dark:text-gray-200">Welcome back, Admin</p>
+
       <div className="ml-auto flex items-center gap-2">
         <button
           type="button"
           onClick={toggleTheme}
-          className="rounded-md p-2 text-gray-600 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-blue-600 dark:text-gray-300 dark:hover:bg-gray-800"
+          className="rounded-md p-2 text-gray-600 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-purple-600 dark:text-gray-300 dark:hover:bg-gray-800"
           aria-label={`Switch to ${nextTheme} theme`}
           title={`Switch to ${nextTheme} theme`}
         >
@@ -36,7 +38,7 @@ export function Header({ sidebarId, isSidebarOpen, onMenuClick }: HeaderProps) {
         </button>
         <div
           aria-hidden="true"
-          className="grid size-9 place-items-center rounded-full bg-blue-100 text-sm font-semibold text-blue-700 dark:bg-blue-500/20 dark:text-blue-300"
+          className="grid size-9 place-items-center rounded-full bg-purple-100 text-sm font-semibold text-purple-700 dark:bg-purple-500/20 dark:text-purple-300"
         >
           AM
         </div>
