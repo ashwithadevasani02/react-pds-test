@@ -118,7 +118,7 @@ export function OrdersTable({ orders, initialPageSize = 10 }: OrdersTableProps) 
                     <button
                       type="button"
                       onClick={() => updateSort(column.key)}
-                      className={`inline-flex items-center gap-1 rounded uppercase hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-purple-600 dark:hover:text-gray-100 ${
+                      className={`inline-flex items-center gap-1 rounded uppercase hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-pink-600 dark:hover:text-gray-100 ${
                         isSorted ? 'text-gray-900 dark:text-gray-100' : ''
                       }`}
                     >

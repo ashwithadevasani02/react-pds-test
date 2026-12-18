@@ -53,7 +53,7 @@ function CustomerProfile({ detail }: { detail: CustomerDetail }) {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
         <div
           aria-hidden="true"
-          className="grid size-16 place-items-center rounded-full bg-purple-100 text-xl font-semibold text-purple-700 dark:bg-purple-500/20 dark:text-purple-300"
+          className="grid size-16 place-items-center rounded-full bg-pink-100 text-xl font-semibold text-pink-700 dark:bg-pink-500/20 dark:text-pink-300"
         >
           {initials}
         </div>
