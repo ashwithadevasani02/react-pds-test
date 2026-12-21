@@ -24,7 +24,10 @@ export function Header({ sidebarId, isSidebarOpen, onMenuClick }: HeaderProps) {
         <MenuIcon className="size-5" />
       </button>
 
-      <p className="hidden text-sm font-medium text-gray-700 sm:block dark:text-gray-200">Welcome back, Admin</p>
+      <div className="hidden sm:block">
+        <p className="text-sm font-semibold text-gray-900 dark:text-gray-100">Welcome back, Alex</p>
+        <p className="text-xs text-gray-500 dark:text-gray-400">Here&apos;s what&apos;s happening in your store today.</p>
+      </div>
 
       <div className="ml-auto flex items-center gap-2">
         <button
@@ -38,7 +41,7 @@ export function Header({ sidebarId, isSidebarOpen, onMenuClick }: HeaderProps) {
         </button>
         <div
           aria-hidden="true"
-          className="grid size-9 place-items-center rounded-full bg-pink-100 text-sm font-semibold text-pink-700 dark:bg-pink-500/20 dark:text-pink-300"
+          className="grid size-9 place-items-center rounded-full bg-linear-to-br from-pink-500 to-orange-400 text-sm font-semibold text-white shadow-sm ring-2 ring-white dark:ring-gray-900"
         >
           AM
         </div>
