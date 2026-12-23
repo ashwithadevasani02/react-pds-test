@@ -33,7 +33,7 @@ export function Header({ sidebarId, isSidebarOpen, onMenuClick }: HeaderProps) {
         <button
           type="button"
           onClick={toggleTheme}
-          className="rounded-md p-2 text-gray-600 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-cyan-600 dark:text-gray-300 dark:hover:bg-gray-800"
+          className="rounded-md p-2 text-gray-600 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-brown-600 dark:text-gray-300 dark:hover:bg-gray-800"
           aria-label={`Switch to ${nextTheme} theme`}
           title={`Switch to ${nextTheme} theme`}
         >
@@ -41,7 +41,7 @@ export function Header({ sidebarId, isSidebarOpen, onMenuClick }: HeaderProps) {
         </button>
         <div
           aria-hidden="true"
-          className="grid size-9 place-items-center rounded-full bg-linear-to-br from-cyan-700 to-teal-600 text-sm font-semibold text-white shadow-sm ring-2 ring-white dark:ring-gray-900"
+          className="grid size-9 place-items-center rounded-full bg-linear-to-br from-brown-700 to-brown-500 text-sm font-semibold text-white shadow-sm ring-2 ring-white dark:ring-gray-900"
         >
           AM
         </div>

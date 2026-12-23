@@ -3,13 +3,28 @@
 /* Dark mode is driven by a `.dark` class on <html> (see ThemeProvider). */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Brand colour. Tailwind has no brown, so the scale is defined here. */
+@theme {
+  --color-brown-50: #faf6f2;
+  --color-brown-100: #f2e8de;
+  --color-brown-200: #e4d0bc;
+  --color-brown-300: #d2b08f;
+  --color-brown-400: #c08f66;
+  --color-brown-500: #a97148;
+  --color-brown-600: #8f5a36;
+  --color-brown-700: #75472b;
+  --color-brown-800: #5e3924;
+  --color-brown-900: #4a2e1f;
+  --color-brown-950: #2a1810;
+}
+
 /*
  * Chart colours live in CSS variables so light and dark mode each get their own,
  * hand-picked steps instead of an automatic inversion. Categorical slots are
  * always assigned in the same order so a series keeps its colour everywhere.
  */
 :root {
-  --series-1: #0891b2;
+  --series-1: #8f5a36;
   --series-2: #f47230;
   --series-3: #db2777;
   --series-4: #f2a600;
@@ -22,7 +37,7 @@
 }
 
 .dark {
-  --series-1: #22d3ee;
+  --series-1: #c08f66;
   --series-2: #e76624;
   --series-3: #f472b6;
   --series-4: #d28e05;
@@ -47,15 +62,15 @@ body {
 /* A few shared component classes keep the JSX readable. */
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cyan-700 px-5 py-2 text-sm font-medium text-white shadow-sm transition-colors hover:bg-cyan-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600 disabled:cursor-not-allowed disabled:opacity-60;
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brown-700 px-5 py-2 text-sm font-medium text-white shadow-sm transition-colors hover:bg-brown-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brown-600 disabled:cursor-not-allowed disabled:opacity-60;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm transition-colors hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600 disabled:cursor-not-allowed disabled:opacity-60 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm transition-colors hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brown-600 disabled:cursor-not-allowed disabled:opacity-60 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800;
   }
 
   .input {
-    @apply block w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 shadow-sm placeholder:text-gray-400 focus:border-cyan-500 focus:outline-2 focus:outline-cyan-500/30 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100 dark:placeholder:text-gray-500;
+    @apply block w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 shadow-sm placeholder:text-gray-400 focus:border-brown-500 focus:outline-2 focus:outline-brown-500/30 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100 dark:placeholder:text-gray-500;
   }
 
   .input[aria-invalid='true'] {
@@ -67,6 +82,6 @@ body {
   }
 
   .link {
-    @apply font-medium text-cyan-700 hover:underline focus-visible:outline-2 focus-visible:outline-cyan-600 dark:text-cyan-400;
+    @apply font-medium text-brown-700 hover:underline focus-visible:outline-2 focus-visible:outline-brown-600 dark:text-brown-400;
   }
 }

@@ -183,7 +183,7 @@ function Checkbox({ id, label, description, ...inputProps }: CheckboxProps) {
       <input
         id={id}
         type="checkbox"
-        className="mt-0.5 size-4 rounded border-gray-300 accent-cyan-600"
+        className="mt-0.5 size-4 rounded border-gray-300 accent-brown-600"
         aria-describedby={description ? `${id}-description` : undefined}
         {...inputProps}
       />

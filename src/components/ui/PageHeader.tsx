@@ -12,7 +12,7 @@ export function PageHeader({ title, description, actions }: PageHeaderProps) {
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
         {description && <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">{description}</p>}
-        <span aria-hidden="true" className="mt-3 block h-1 w-16 rounded-full bg-linear-to-r from-cyan-600 to-teal-400 dark:from-cyan-400 dark:to-teal-300" />
+        <span aria-hidden="true" className="mt-3 block h-1 w-16 rounded-full bg-linear-to-r from-brown-600 to-brown-300 dark:from-brown-400 dark:to-brown-200" />
       </div>
       {actions}
     </div>
