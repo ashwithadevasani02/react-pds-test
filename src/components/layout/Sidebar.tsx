@@ -33,7 +33,7 @@ export function Sidebar({ id, isOpen, onClose }: SidebarProps) {
           <span className="flex items-center gap-2 font-semibold">
             <span
               aria-hidden="true"
-              className="grid size-8 place-items-center rounded-lg bg-linear-to-br from-pink-600 to-orange-400 text-white shadow-sm"
+              className="grid size-8 place-items-center rounded-lg bg-linear-to-br from-cyan-700 to-teal-600 text-white shadow-sm"
             >
               <ChartIcon className="size-5" />
             </span>
@@ -58,9 +58,9 @@ export function Sidebar({ id, isOpen, onClose }: SidebarProps) {
                   end={end}
                   onClick={onClose}
                   className={({ isActive }) =>
-                    `flex items-center gap-3 rounded-lg border-l-4 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-pink-600 ${
+                    `flex items-center gap-3 rounded-lg border-l-4 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-cyan-600 ${
                       isActive
-                        ? 'border-pink-600 bg-pink-50 font-semibold text-pink-700 shadow-sm dark:border-pink-400 dark:bg-pink-500/15 dark:text-pink-300'
+                        ? 'border-cyan-600 bg-cyan-50 font-semibold text-cyan-700 shadow-sm dark:border-cyan-400 dark:bg-cyan-500/15 dark:text-cyan-300'
                         : 'border-transparent text-gray-600 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100'
                     }`
                   }

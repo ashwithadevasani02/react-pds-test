@@ -16,7 +16,7 @@ export function KpiCard({ label, value, change }: KpiCardProps) {
   }[trend];
 
   return (
-    <div className="rounded-2xl border border-l-4 border-gray-200 border-l-pink-500 bg-linear-to-br from-white to-pink-50/70 p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-gray-800 dark:border-l-pink-400 dark:from-gray-900 dark:to-pink-500/5">
+    <div className="rounded-2xl border border-l-4 border-gray-200 border-l-cyan-500 bg-linear-to-br from-white to-cyan-50/70 p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-gray-800 dark:border-l-cyan-400 dark:from-gray-900 dark:to-cyan-500/5">
       <p className="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{label}</p>
       <p className="mt-2 text-3xl font-bold tracking-tight tabular-nums">{value}</p>
       <p className="mt-2 flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
